@@ -5,6 +5,8 @@ Python developer from India building Telegram bots.
 ## 🤖 What I'm building
 - **Lily** — an advanced Telegram group-management bot with moderation,
   federations, notes/filters, antiflood, AI commands and central logging
+  🤖 Try Lily on Telegram: [@lily_roxbot](https://t.me/lily_roxbot)
+
 - **Gemini AI bot** — a DM-only AI assistant with conversation memory
 
 ## 🛠 Tech I work with
